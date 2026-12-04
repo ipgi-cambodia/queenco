@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 04:49",
+  "updatedAt": "2026-12-05 06:06",
   "headers": [
     "Rank",
     "Membership#",
@@ -23,9 +23,9 @@
       "rank": 2,
       "membershipNo": "2359",
       "prizes": "$1,088.00",
-      "points": 43664,
+      "points": 51429,
       "pointsLevelFor2xMultiplier": 50000,
-      "pointsLevelForMultiplier": -6336,
+      "pointsLevelForMultiplier": 1429,
       "newPrizes": "$2,176.00"
     },
     {
@@ -59,9 +59,9 @@
       "rank": 6,
       "membershipNo": "1813",
       "prizes": "$188.00",
-      "points": 25701,
+      "points": 28245,
       "pointsLevelFor2xMultiplier": 9000,
-      "pointsLevelForMultiplier": 16701,
+      "pointsLevelForMultiplier": 19245,
       "newPrizes": "$376.00"
     },
     {
