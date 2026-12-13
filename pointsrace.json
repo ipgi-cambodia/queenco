@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 06:13",
+  "updatedAt": "2026-12-14 06:10",
   "headers": [
     "Rank",
     "Membership#",
@@ -14,63 +14,63 @@
       "rank": 1,
       "membershipNo": "2359",
       "prizes": "$1,888.00",
-      "points": 62142,
+      "points": 24697,
       "pointsLevelFor2xMultiplier": 100000,
-      "pointsLevelForMultiplier": -37858,
+      "pointsLevelForMultiplier": -75303,
       "newPrizes": "$3,776.00"
     },
     {
       "rank": 2,
-      "membershipNo": "1813",
+      "membershipNo": "2599",
       "prizes": "$1,088.00",
-      "points": 43147,
+      "points": 5395,
       "pointsLevelFor2xMultiplier": 50000,
-      "pointsLevelForMultiplier": -6853,
+      "pointsLevelForMultiplier": -44605,
       "newPrizes": "$2,176.00"
     },
     {
       "rank": 3,
-      "membershipNo": "3167",
+      "membershipNo": "3118",
       "prizes": "$888.00",
-      "points": 42622,
+      "points": 4179,
       "pointsLevelFor2xMultiplier": 25000,
-      "pointsLevelForMultiplier": 17622,
+      "pointsLevelForMultiplier": -20821,
       "newPrizes": "$1,776.00"
     },
     {
       "rank": 4,
-      "membershipNo": "2599",
+      "membershipNo": "2980",
       "prizes": "$588.00",
-      "points": 26275,
+      "points": 1398,
       "pointsLevelFor2xMultiplier": 20000,
-      "pointsLevelForMultiplier": 6275,
+      "pointsLevelForMultiplier": -18602,
       "newPrizes": "$1,176.00"
     },
     {
       "rank": 5,
-      "membershipNo": "2809",
+      "membershipNo": "3167",
       "prizes": "$388.00",
-      "points": 24860,
+      "points": 1207,
       "pointsLevelFor2xMultiplier": 10000,
-      "pointsLevelForMultiplier": 14860,
+      "pointsLevelForMultiplier": -8793,
       "newPrizes": "$776.00"
     },
     {
       "rank": 6,
-      "membershipNo": "3168",
+      "membershipNo": "1283",
       "prizes": "$188.00",
-      "points": 21603,
+      "points": 958,
       "pointsLevelFor2xMultiplier": 9000,
-      "pointsLevelForMultiplier": 12603,
+      "pointsLevelForMultiplier": -8042,
       "newPrizes": "$376.00"
     },
     {
       "rank": 7,
-      "membershipNo": "3160",
+      "membershipNo": "2519",
       "prizes": "$88.00",
-      "points": 15755,
+      "points": 842,
       "pointsLevelFor2xMultiplier": 8000,
-      "pointsLevelForMultiplier": 7755,
+      "pointsLevelForMultiplier": -7158,
       "newPrizes": "$176.00"
     }
   ]
