@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 05:55",
+  "updatedAt": "2026-12-20 06:07",
   "headers": [
     "Rank",
     "Membership#",
@@ -14,9 +14,9 @@
       "rank": 1,
       "membershipNo": "1813",
       "prizes": "$1,888.00",
-      "points": 28793,
+      "points": 35267,
       "pointsLevelFor2xMultiplier": 100000,
-      "pointsLevelForMultiplier": -71207,
+      "pointsLevelForMultiplier": -64733,
       "newPrizes": "$3,776.00"
     },
     {
@@ -30,47 +30,47 @@
     },
     {
       "rank": 3,
-      "membershipNo": "2980",
+      "membershipNo": "2955",
       "prizes": "$888.00",
-      "points": 9198,
+      "points": 14717,
       "pointsLevelFor2xMultiplier": 25000,
-      "pointsLevelForMultiplier": -15802,
+      "pointsLevelForMultiplier": -10283,
       "newPrizes": "$1,776.00"
     },
     {
       "rank": 4,
       "membershipNo": "2591",
       "prizes": "$588.00",
-      "points": 8275,
+      "points": 10632,
       "pointsLevelFor2xMultiplier": 20000,
-      "pointsLevelForMultiplier": -11725,
+      "pointsLevelForMultiplier": -9368,
       "newPrizes": "$1,176.00"
     },
     {
       "rank": 5,
-      "membershipNo": "2267",
+      "membershipNo": "2980",
       "prizes": "$388.00",
-      "points": 6226,
+      "points": 10049,
       "pointsLevelFor2xMultiplier": 10000,
-      "pointsLevelForMultiplier": -3774,
+      "pointsLevelForMultiplier": 49,
       "newPrizes": "$776.00"
     },
     {
       "rank": 6,
-      "membershipNo": "2599",
+      "membershipNo": "2809",
       "prizes": "$188.00",
-      "points": 5395,
+      "points": 8968,
       "pointsLevelFor2xMultiplier": 9000,
-      "pointsLevelForMultiplier": -3605,
+      "pointsLevelForMultiplier": -32,
       "newPrizes": "$376.00"
     },
     {
       "rank": 7,
-      "membershipNo": "2955",
+      "membershipNo": "2267",
       "prizes": "$88.00",
-      "points": 5052,
+      "points": 7969,
       "pointsLevelFor2xMultiplier": 8000,
-      "pointsLevelForMultiplier": -2948,
+      "pointsLevelForMultiplier": -31,
       "newPrizes": "$176.00"
     }
   ]
