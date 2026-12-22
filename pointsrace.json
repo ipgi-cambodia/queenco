@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 06:08",
+  "updatedAt": "2026-12-23 06:03",
   "headers": [
     "Rank",
     "Membership#",
@@ -12,29 +12,29 @@
   "participants": [
     {
       "rank": 1,
-      "membershipNo": "2809",
+      "membershipNo": "1813",
       "prizes": "$1,888.00",
-      "points": 26165,
+      "points": 43188,
       "pointsLevelFor2xMultiplier": 100000,
-      "pointsLevelForMultiplier": -73835,
+      "pointsLevelForMultiplier": -56812,
       "newPrizes": "$3,776.00"
     },
     {
       "rank": 2,
-      "membershipNo": "1813",
+      "membershipNo": "2746",
       "prizes": "$1,088.00",
-      "points": 23925,
+      "points": 26848,
       "pointsLevelFor2xMultiplier": 50000,
-      "pointsLevelForMultiplier": -26075,
+      "pointsLevelForMultiplier": -23152,
       "newPrizes": "$2,176.00"
     },
     {
       "rank": 3,
-      "membershipNo": "2746",
+      "membershipNo": "2809",
       "prizes": "$888.00",
-      "points": 17261,
+      "points": 26165,
       "pointsLevelFor2xMultiplier": 25000,
-      "pointsLevelForMultiplier": -7739,
+      "pointsLevelForMultiplier": 1165,
       "newPrizes": "$1,776.00"
     },
     {
@@ -48,29 +48,29 @@
     },
     {
       "rank": 5,
-      "membershipNo": "2980",
+      "membershipNo": "3160",
       "prizes": "$388.00",
-      "points": 5346,
+      "points": 13126,
       "pointsLevelFor2xMultiplier": 10000,
-      "pointsLevelForMultiplier": -4654,
+      "pointsLevelForMultiplier": 3126,
       "newPrizes": "$776.00"
     },
     {
       "rank": 6,
-      "membershipNo": "2591",
+      "membershipNo": "2599",
       "prizes": "$188.00",
-      "points": 1547,
+      "points": 12550,
       "pointsLevelFor2xMultiplier": 9000,
-      "pointsLevelForMultiplier": -7453,
+      "pointsLevelForMultiplier": 3550,
       "newPrizes": "$376.00"
     },
     {
       "rank": 7,
-      "membershipNo": "3123",
+      "membershipNo": "3118",
       "prizes": "$88.00",
-      "points": 1046,
+      "points": 6761,
       "pointsLevelFor2xMultiplier": 8000,
-      "pointsLevelForMultiplier": -6954,
+      "pointsLevelForMultiplier": -1239,
       "newPrizes": "$176.00"
     }
   ]
