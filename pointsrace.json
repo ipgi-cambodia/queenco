@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 06:24",
+  "updatedAt": "2026-12-30 06:06",
   "headers": [
     "Rank",
     "Membership#",
@@ -14,54 +14,54 @@
       "rank": 1,
       "membershipNo": "2359",
       "prizes": "$1,888.00",
-      "points": 34633,
+      "points": 56380,
       "pointsLevelFor2xMultiplier": 100000,
-      "pointsLevelForMultiplier": -65367,
+      "pointsLevelForMultiplier": -43620,
       "newPrizes": "$3,776.00"
     },
     {
       "rank": 2,
       "membershipNo": "1813",
       "prizes": "$1,088.00",
-      "points": 28664,
+      "points": 40437,
       "pointsLevelFor2xMultiplier": 50000,
-      "pointsLevelForMultiplier": -21336,
+      "pointsLevelForMultiplier": -9563,
       "newPrizes": "$2,176.00"
     },
     {
       "rank": 3,
-      "membershipNo": "3118",
+      "membershipNo": "2599",
       "prizes": "$888.00",
-      "points": 16125,
+      "points": 30128,
       "pointsLevelFor2xMultiplier": 25000,
-      "pointsLevelForMultiplier": -8875,
+      "pointsLevelForMultiplier": 5128,
       "newPrizes": "$1,776.00"
     },
     {
       "rank": 4,
-      "membershipNo": "2599",
+      "membershipNo": "3118",
       "prizes": "$588.00",
-      "points": 15204,
+      "points": 20160,
       "pointsLevelFor2xMultiplier": 20000,
-      "pointsLevelForMultiplier": -4796,
+      "pointsLevelForMultiplier": 160,
       "newPrizes": "$1,176.00"
     },
     {
       "rank": 5,
-      "membershipNo": "3178",
+      "membershipNo": "2907",
       "prizes": "$388.00",
-      "points": 3513,
+      "points": 16232,
       "pointsLevelFor2xMultiplier": 10000,
-      "pointsLevelForMultiplier": -6487,
+      "pointsLevelForMultiplier": 6232,
       "newPrizes": "$776.00"
     },
     {
       "rank": 6,
-      "membershipNo": "2907",
+      "membershipNo": "3178",
       "prizes": "$188.00",
-      "points": 3175,
+      "points": 3513,
       "pointsLevelFor2xMultiplier": 9000,
-      "pointsLevelForMultiplier": -5825,
+      "pointsLevelForMultiplier": -5487,
       "newPrizes": "$376.00"
     },
     {
