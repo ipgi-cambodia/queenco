@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 06:27",
+  "updatedAt": "2027-01-01 06:04",
   "headers": [
     "Rank",
     "Membership#",
@@ -23,54 +23,54 @@
       "rank": 2,
       "membershipNo": "1813",
       "prizes": "$1,088.00",
-      "points": 45939,
+      "points": 53254,
       "pointsLevelFor2xMultiplier": 50000,
-      "pointsLevelForMultiplier": -4061,
+      "pointsLevelForMultiplier": 3254,
       "newPrizes": "$2,176.00"
     },
     {
       "rank": 3,
       "membershipNo": "2599",
       "prizes": "$888.00",
-      "points": 34842,
+      "points": 39490,
       "pointsLevelFor2xMultiplier": 25000,
-      "pointsLevelForMultiplier": 9842,
+      "pointsLevelForMultiplier": 14490,
       "newPrizes": "$1,776.00"
     },
     {
       "rank": 4,
-      "membershipNo": "3118",
+      "membershipNo": "1808",
       "prizes": "$588.00",
-      "points": 27985,
+      "points": 37483,
       "pointsLevelFor2xMultiplier": 20000,
-      "pointsLevelForMultiplier": 7985,
+      "pointsLevelForMultiplier": 17483,
       "newPrizes": "$1,176.00"
     },
     {
       "rank": 5,
-      "membershipNo": "2907",
+      "membershipNo": "2809",
       "prizes": "$388.00",
-      "points": 22462,
+      "points": 32088,
       "pointsLevelFor2xMultiplier": 10000,
-      "pointsLevelForMultiplier": 12462,
+      "pointsLevelForMultiplier": 22088,
       "newPrizes": "$776.00"
     },
     {
       "rank": 6,
-      "membershipNo": "2809",
+      "membershipNo": "3118",
       "prizes": "$188.00",
-      "points": 13683,
+      "points": 30925,
       "pointsLevelFor2xMultiplier": 9000,
-      "pointsLevelForMultiplier": 4683,
+      "pointsLevelForMultiplier": 21925,
       "newPrizes": "$376.00"
     },
     {
       "rank": 7,
-      "membershipNo": "2267",
+      "membershipNo": "2907",
       "prizes": "$88.00",
-      "points": 4772,
+      "points": 28020,
       "pointsLevelFor2xMultiplier": 8000,
-      "pointsLevelForMultiplier": -3228,
+      "pointsLevelForMultiplier": 20020,
       "newPrizes": "$176.00"
     }
   ]
